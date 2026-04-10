@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - تجربة</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark-bg: #0a0a0a;
+            --card-bg: #1a1a1a;
+        }
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--dark-bg);
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+        .header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            height: 200px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 3px solid var(--gold);
+        }
+        .header h1 { color: var(--gold); margin: 0; font-size: 2.5rem; text-shadow: 2px 2px 4px #000; }
+        .container { padding: 20px; max-width: 500px; margin: auto; }
+        .section-title {
+            color: var(--gold);
+            border-right: 4px solid var(--gold);
+            padding-right: 10px;
+            margin: 30px 0 15px;
+            font-size: 1.5rem;
+        }
+        .menu-item {
+            background: var(--card-bg);
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid #333;
+            transition: transform 0.3s;
+        }
+        .menu-item:hover { transform: scale(1.02); border-color: var(--gold); }
+        .details h3 { margin: 0; font-size: 1.1rem; color: #fff; }
+        .details p { margin: 5px 0 0; font-size: 0.85rem; color: #aaa; }
+        .price { color: var(--gold); font-weight: bold; font-size: 1.2rem; }
+        .footer { text-align: center; padding: 20px; font-size: 0.8rem; color: #666; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>اسم المطعم</h1>
+        <p>تجربة المنيو الرقمي</p>
+    </div>
+
+    <div class="container">
+        <div class="section-title">الأكثر مبيعاً</div>
+        
+        <div class="menu-item">
+            <div class="details">
+                <h3>بيتزا بريميم</h3>
+                <p>عجينة إيطالية مع صوص الطماطم السري</p>
+            </div>
+            <div class="price">180 EGP</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="details">
+                <h3>باستا ألفريدو</h3>
+                <p>مكرونة بصوص الكريم الغني والدجاج</p>
+            </div>
+            <div class="price">150 EGP</div>
+        </div>
+
+        <div class="section-title">المشروبات</div>
+        
+        <div class="menu-item">
+            <div class="details">
+                <h3>موهيتو فريش</h3>
+                <p>نعناع، ليمون، صودا</p>
+            </div>
+            <div class="price">65 EGP</div>
+        </div>
+    </div>
+
+    <div class="footer">
+        تم البرمجة بواسطة مو - 2026
+    </div>
+
+</body>
+</html>
